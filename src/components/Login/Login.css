@@ -60,6 +60,12 @@
     font-weight: 600;
     color: #666666;
     letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.ai-team:hover {
+    color: #111111;
 }
 
 /* Main content layout */

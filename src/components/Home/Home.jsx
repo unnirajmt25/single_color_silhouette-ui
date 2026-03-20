@@ -18,7 +18,7 @@ const Home = () => {
             <nav className="home-navbar">
                 <div className="home-logo">VITA.3.0</div>
                 <div className="home-nav-links">
-                    <a href="#projects">AI TEAM RESERVED</a>
+                    <Link to="/terms">Policys</Link>
                     <Link to="/about">About</Link>
                     <a href="#contact">Project</a>
                 </div>

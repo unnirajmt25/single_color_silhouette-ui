@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 import './Login.css'
 
 const Login = () => {
@@ -32,7 +32,7 @@ const Login = () => {
                 <div className="branding-section">
                     <p className="subtitle">Intelligence that feels Human</p>
                 </div>
-                <div className="ai-team">AI TEAM RESERVED</div>
+                <Link to="/terms" className="ai-team">AI TEAM RESERVED</Link>
             </header>
 
             <main className="login-main-content">
